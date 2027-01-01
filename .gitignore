@@ -1,0 +1,15 @@
+# Build artifacts
+.build/
+# Xcode-derived files
+*.pbxproj
+# App wrapper
+*.app
+# VS Code
+.vscode/
+# SwiftPM
+*.xcodeproj
+*.xcworkspace
+# CoreData
+*.mom
+# Soundcore H30i Control app specific
+Soundcore\ H30i\ Control.app/
