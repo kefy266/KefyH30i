@@ -1,0 +1,724 @@
+[
+  {
+    "isFramework" : true,
+    "moduleName" : "Accessibility",
+    "modulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/Accessibility-QRQMOPWFG78R.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "AppKit",
+    "modulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/AppKit-WPKZBLI1B4A5.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "AudioToolbox",
+    "modulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/AudioToolbox-3EXO0BIAVFMLG.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "ColorSync",
+    "modulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/ColorSync-2Z1HFBRXACI2W.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "Combine",
+    "modulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/Combine-1C9F01TA2BMLX.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "CoreAudio",
+    "modulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/CoreAudio-FCH10WZK96US.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "CoreData",
+    "modulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/CoreData-1OHVT389NZWY7.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "CoreFoundation",
+    "modulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/CoreFoundation-BOA0N02LSTZ3.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "CoreGraphics",
+    "modulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/CoreGraphics-3Q4ASTGS6L6T7.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "CoreImage",
+    "modulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/CoreImage-3FJZ43D2D3LFG.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "CoreMIDI",
+    "modulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/CoreMIDI-1F9Y98BNR10ZY.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "CoreMedia",
+    "modulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/CoreMedia-1XIZNVDXTUYBF.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "CoreText",
+    "modulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/CoreText-1I889K55HJ5DE.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "CoreTransferable",
+    "modulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/CoreTransferable-PU6EWAFWWIHF.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "CoreVideo",
+    "modulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/CoreVideo-23BTT7OZWOVG1.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "Darwin",
+    "modulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/Darwin-23U9U03OG398S.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "DataDetection",
+    "modulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/DataDetection-3IYTI7FM7RVOJ.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "DeveloperToolsSupport",
+    "modulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/DeveloperToolsSupport-1UF33CHWLS257.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "Dispatch",
+    "modulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/Dispatch-6YV5MID3XZ79.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "Foundation",
+    "modulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/Foundation-9O1I7WBW1BC3.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "IOKit",
+    "modulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/IOKit-3LC7CK9FIV9TP.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "ImageIO",
+    "modulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/ImageIO-24Z3JCVAVEH8S.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "Metal",
+    "modulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/Metal-2DEZR2XU8G3T6.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "OSLog",
+    "modulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/OSLog-2R641AY4OMV82.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "ObjectiveC",
+    "modulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/ObjectiveC-1K2EXY8VQARNM.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "Observation",
+    "modulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/Observation-1YEHQ65TBD32D.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "QuartzCore",
+    "modulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/QuartzCore-AZLNUJH09TRT.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "Spatial",
+    "modulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/Spatial-2GSY48WTHTG98.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "Swift",
+    "modulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/Swift-2RKUQH7KAWGWO.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "SwiftOnoneSupport",
+    "modulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/SwiftOnoneSupport-2YZ9COHE4G9TB.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "SwiftUI",
+    "modulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/SwiftUI-2IFO17A2UO3HB.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "SwiftUICore",
+    "modulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/SwiftUICore-2WKA8RO01F6QF.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "Symbols",
+    "modulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/Symbols-37UISPJ4LDOU2.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "Synchronization",
+    "modulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/Synchronization-1O96I5E6WF29R.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "System",
+    "modulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/System-10M9BW4WXACU7.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "UniformTypeIdentifiers",
+    "modulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/UniformTypeIdentifiers-2CYU5LLBWGGLL.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "XPC",
+    "modulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/XPC-1L2AW1RPBDMOI.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "_Builtin_float",
+    "modulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_float-RJFGUXAE1YXY.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "_Concurrency",
+    "modulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/_Concurrency-3HKYBG1A416FR.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "_DarwinFoundation1",
+    "modulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation1-B63VM4F9ATPT.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "_DarwinFoundation2",
+    "modulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation2-2PHENEH5J6WCI.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "_DarwinFoundation3",
+    "modulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation3-2M71G5G4R609M.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "_StringProcessing",
+    "modulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/_StringProcessing-3A5W080QXB4TO.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "os",
+    "modulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/os-2XFITAUKNDOLJ.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "simd",
+    "modulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/simd-HLQH1A32JW4Z.swiftmodule"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/System\/Library\/Frameworks\/Accessibility.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/Accessibility-E2D9ZD2UY43MKXZVL50QTD57.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Accessibility"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/System\/Library\/Frameworks\/AppKit.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/AppKit-E1K6QZCQW3TP9IYJRUHJ7VM6.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "AppKit"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/System\/Library\/Frameworks\/ApplicationServices.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/ApplicationServices-EX5K3SJG7UL8FRUV1UCA9G6BM.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "ApplicationServices"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/System\/Library\/Frameworks\/AudioToolbox.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/AudioToolbox-DH6X7TRURLGJPL5B10FZMKFRW.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "AudioToolbox"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/System\/Library\/Frameworks\/CFNetwork.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/CFNetwork-BEJKPDL2OQVXWZWMA4MMTUCWX.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CFNetwork"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/usr\/include\/cups.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/CUPS-A27V06H3EFPMFQABW1O7QV1RT.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CUPS"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/System\/Library\/Frameworks\/Carbon.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/Carbon-DWO7T5OHJG93HN5XWHHP0GVWO.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Carbon"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/System\/Library\/Frameworks\/ColorSync.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/ColorSync-90ZM6GA418V9OPK4Z3KODH0RT.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "ColorSync"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/System\/Library\/Frameworks\/CoreAudio.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/CoreAudio-4LCX6FR9IMHKUHTETVTV2IP2E.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreAudio"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/System\/Library\/Frameworks\/CoreAudioTypes.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/CoreAudioTypes-6M7NTCBG4163C06YAWWZOZV3H.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreAudioTypes"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/System\/Library\/Frameworks\/CoreBluetooth.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/CoreBluetooth-AKMWL0RPIEXK1H9QBDK74PYFV.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreBluetooth"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/System\/Library\/Frameworks\/CoreData.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/CoreData-74U5C50DKM15KAP8AE0OWLC8I.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreData"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/System\/Library\/Frameworks\/CoreFoundation.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/CoreFoundation-CYY3HM3XWDBROC09L28706U4Y.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreFoundation"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/System\/Library\/Frameworks\/CoreGraphics.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/CoreGraphics-B2TZHETFVNCXC4S2DQL5R80VA.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreGraphics"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/System\/Library\/Frameworks\/CoreImage.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/CoreImage-DLFCJPNRPKZMXZEBSGAN5CARE.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreImage"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/System\/Library\/Frameworks\/CoreMIDI.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/CoreMIDI-BU84FXH0F6QP6LHWOCXEQXJI9.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreMIDI"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/System\/Library\/Frameworks\/CoreMedia.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/CoreMedia-2JLACWAD47ZAMYAITCYB98T2D.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreMedia"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/System\/Library\/Frameworks\/CoreServices.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/CoreServices-6WUJ3S9C61WUGACR0V1Z2A5EJ.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreServices"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/System\/Library\/Frameworks\/CoreText.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/CoreText-7ZQY04GH21M86U7VADC4CO6H0.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreText"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/System\/Library\/Frameworks\/CoreTransferable.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/CoreTransferable-AL8QRH1GQTPI9LCK5NGJFKNP0.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreTransferable"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/System\/Library\/Frameworks\/CoreVideo.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/CoreVideo-6QTYOIJIBSK191WCA8BNCHDQ3.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreVideo"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/usr\/include\/Darwin.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/Darwin-9M7E7XGUTIJPK471RLFZHXUUZ.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Darwin"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/System\/Library\/Frameworks\/DataDetection.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/DataDetection-9XZ9HBS7F03IVVALR5PUL8BFO.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "DataDetection"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/System\/Library\/Frameworks\/DeveloperToolsSupport.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/DeveloperToolsSupport-8Y3T50FOP2VRLNBXSYC34YWEY.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "DeveloperToolsSupport"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/System\/Library\/Frameworks\/DiskArbitration.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/DiskArbitration-39DBKU2DKU5U4135XY6G0VY4N.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "DiskArbitration"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/usr\/include\/dispatch.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/Dispatch-C9OHDHSZVR29ZI0RDKP3DPYN8.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Dispatch"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/System\/Library\/Frameworks\/Foundation.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/Foundation-6TROOIYSE700WEJXU6W79TEZS.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Foundation"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/System\/Library\/Frameworks\/IOBluetooth.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/IOBluetooth-4C87YE8JW7NKB0JAD2FTPJS8R.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "IOBluetooth"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/System\/Library\/Frameworks\/IOKit.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/IOKit-8PWMWH8D02WWCVDMIYQ5BXFM8.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "IOKit"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/System\/Library\/Frameworks\/IOSurface.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/IOSurface-3TYOMJ6AHFFX17Q0IAF44HT2P.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "IOSurface"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/System\/Library\/Frameworks\/ImageIO.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/ImageIO-1MP2C7HT8GAFHQR191QI06UZD.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "ImageIO"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/usr\/include\/DarwinBasic.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/MachO-DVRC7UX510H1U38D4G7F971VB.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "MachO"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/System\/Library\/Frameworks\/Metal.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/Metal-8T32ZGLHQT2PLVUGOFCVS9LF9.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Metal"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/System\/Library\/Frameworks\/OSLog.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/OSLog-25L6G1YVA4YIC8N2N6DHHKIP8.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "OSLog"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/usr\/include\/ObjectiveC.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/ObjectiveC-DZ8HXRC8D315SKVWXNIAZBALX.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "ObjectiveC"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/System\/Library\/Frameworks\/OpenGL.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/OpenGL-35OF0F37CJFJJM4CBZ9G2Q5BA.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "OpenGL"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/System\/Library\/Frameworks\/QuartzCore.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/QuartzCore-BNPVOZAKV86OU5HNYJHRVPW2M.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "QuartzCore"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/System\/Library\/Frameworks\/Security.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/Security-8JHOC4GG4G9EVWEIWDV98A7LN.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Security"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/usr\/include\/Spatial\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/Spatial-4TCSCP2VUZK9ZY530BHG5RI6D.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Spatial"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/usr\/lib\/swift\/shims\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/SwiftShims-6TETBZ18GNH0MFZ6UXCPSBMQ0.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "SwiftShims"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/System\/Library\/Frameworks\/SwiftUI.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/SwiftUI-71WGMQHD9BXLCROMV8SBPTDR8.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "SwiftUI"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/System\/Library\/Frameworks\/SwiftUICore.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/SwiftUICore-3B26MRT52RUXMF7IOJJNDU20P.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "SwiftUICore"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/System\/Library\/Frameworks\/Symbols.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/Symbols-7DJS87TB5WACT6DAW0U9C5EQ6.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Symbols"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/System\/Library\/Frameworks\/UniformTypeIdentifiers.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/UniformTypeIdentifiers-B5TJ3Y64ELGD4NB1S8PQB6MLK.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "UniformTypeIdentifiers"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/usr\/include\/xpc.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/XPC-AC4EYIL5F1J0MXAPJGJE2A1HH.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "XPC"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/usr\/include\/DarwinFoundation1.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/_AvailabilityInternal-6ZPCGOVGDZ9D2PDMMIBM9JW91.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_AvailabilityInternal"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_float-40HODU64OZHBBBPB91VKG1O7Z.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_float"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_intrinsics-6ZGKAJ6NHHM7UE5QEM62YA641.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_intrinsics"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_inttypes-68FD9XFI6ERGEH8X2U3HFXVT4.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_inttypes"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_limits-DTP2W5A7UTLXWWK1N8DRE1NH3.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_limits"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_stdarg-5BK4EE8IX3DLMTBTUWKWP9ODS.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_stdarg"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_stdatomic-EY0CDIF1OU4MS5O9IOF4KDTLA.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_stdatomic"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_stdbool-ERIGQBL7RL0G04LPPRM93Z3IV.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_stdbool"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_stddef-BWR77Q6J9YFVON0NJG6MG3OIQ.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_stddef"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_stdint-ER6RB2PZORW8MUX2UPBP5D1A4.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_stdint"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_tgmath-7D8MP5FGDLL3C3MLH3RBS4FOF.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_tgmath"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/usr\/include\/DarwinFoundation1.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation1-DLI6JW0FV6PVJY6TIVY97BDCQ.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_DarwinFoundation1"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/usr\/include\/DarwinFoundation2.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation2-4DLA4CS68QQHR3PDPD4QNEBNV.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_DarwinFoundation2"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/usr\/include\/DarwinFoundation3.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation3-CO0IHATHGUCKW78BTWCTRPK0M.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_DarwinFoundation3"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/usr\/lib\/swift\/shims\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/_SwiftConcurrencyShims-BOPKK6JVEN3S1U2SSE26A8Q57.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_SwiftConcurrencyShims"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/usr\/include\/launch.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/launch-3Y6QNJWXWERV6HT50I0P1Q6MD.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "launch"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/usr\/include\/libDER\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/libDER-5QWM8K3TP8E0KBFEVS7LAEESG.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "libDER"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/usr\/include\/libkern.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/libkern-1WI7UZ5RT6PUZTH3K0B58066N.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "libkern"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/usr\/include\/os.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/os-DCAUN67BH137OU0DKVL7PRFAY.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "os"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/usr\/include\/os.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/os_object-F3Z9I2QKAVYFYT7XCF39XHG9T.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "os_object"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/usr\/include\/os.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/os_workgroup-6B0318OZS5TII7QMYXMDJGLXF.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "os_workgroup"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/ptrauth-5L187W34BLAE16PYUQNW66NDL.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "ptrauth"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/ptrcheck-CQB0D2WOVE53NK12PRKDJUMFS.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "ptrcheck"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/usr\/include\/simd\/module.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/simd-3D92TYT1FXMNLHEJYH68JJMB1.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "simd"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/usr\/include\/c_standard_library.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/string_h-9XTV9NL684P2UPJGOBQYOU5WD.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "string_h"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.3.sdk\/usr\/include\/DarwinFoundation2.modulemap",
+    "clangModulePath" : "\/Users\/kagan\/Documents\/Varsayılan Proje\/SoundcoreH30iControl\/.build\/out\/SDKExplicitPrecompiledModules\/sys_types-2LF5E95F0P0LW3LATF9ULBI75.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "sys_types"
+  }
+]

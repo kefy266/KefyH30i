@@ -1,0 +1,59 @@
+{
+  "" : {
+    "diagnostics" : "/Users/kagan/Documents/Varsayılan Proje/SoundcoreH30iControl/.build/out/Intermediates.noindex/SoundcoreH30iControl.build/Debug/SoundcoreH30iControl-p.build/Objects-normal/arm64/SoundcoreH30iControl-primary.dia",
+    "emit-module-dependencies" : "/Users/kagan/Documents/Varsayılan Proje/SoundcoreH30iControl/.build/out/Intermediates.noindex/SoundcoreH30iControl.build/Debug/SoundcoreH30iControl-p.build/Objects-normal/arm64/SoundcoreH30iControl-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/kagan/Documents/Varsayılan Proje/SoundcoreH30iControl/.build/out/Intermediates.noindex/SoundcoreH30iControl.build/Debug/SoundcoreH30iControl-p.build/Objects-normal/arm64/SoundcoreH30iControl-primary-emit-module.dia",
+    "pch" : "/Users/kagan/Documents/Varsayılan Proje/SoundcoreH30iControl/.build/out/Intermediates.noindex/SoundcoreH30iControl.build/Debug/SoundcoreH30iControl-p.build/Objects-normal/arm64/SoundcoreH30iControl-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/kagan/Documents/Varsayılan Proje/SoundcoreH30iControl/.build/out/Intermediates.noindex/SoundcoreH30iControl.build/Debug/SoundcoreH30iControl-p.build/Objects-normal/arm64/SoundcoreH30iControl-primary.swiftdeps"
+  },
+  "/Users/kagan/Documents/Varsayılan Proje/SoundcoreH30iControl/Sources/SoundcoreH30iControl/AudioController.swift" : {
+    "const-values" : "/Users/kagan/Documents/Varsayılan Proje/SoundcoreH30iControl/.build/out/Intermediates.noindex/SoundcoreH30iControl.build/Debug/SoundcoreH30iControl-p.build/Objects-normal/arm64/AudioController.swiftconstvalues",
+    "dependencies" : "/Users/kagan/Documents/Varsayılan Proje/SoundcoreH30iControl/.build/out/Intermediates.noindex/SoundcoreH30iControl.build/Debug/SoundcoreH30iControl-p.build/Objects-normal/arm64/AudioController.d",
+    "diagnostics" : "/Users/kagan/Documents/Varsayılan Proje/SoundcoreH30iControl/.build/out/Intermediates.noindex/SoundcoreH30iControl.build/Debug/SoundcoreH30iControl-p.build/Objects-normal/arm64/AudioController.dia",
+    "index-unit-output-path" : "/SoundcoreH30iControl.build/Debug/SoundcoreH30iControl-p.build/Objects-normal/arm64/AudioController.o",
+    "llvm-bc" : "/Users/kagan/Documents/Varsayılan Proje/SoundcoreH30iControl/.build/out/Intermediates.noindex/SoundcoreH30iControl.build/Debug/SoundcoreH30iControl-p.build/Objects-normal/arm64/AudioController.bc",
+    "object" : "/Users/kagan/Documents/Varsayılan Proje/SoundcoreH30iControl/.build/out/Intermediates.noindex/SoundcoreH30iControl.build/Debug/SoundcoreH30iControl-p.build/Objects-normal/arm64/AudioController.o",
+    "swift-dependencies" : "/Users/kagan/Documents/Varsayılan Proje/SoundcoreH30iControl/.build/out/Intermediates.noindex/SoundcoreH30iControl.build/Debug/SoundcoreH30iControl-p.build/Objects-normal/arm64/AudioController.swiftdeps",
+    "swiftmodule" : "/Users/kagan/Documents/Varsayılan Proje/SoundcoreH30iControl/.build/out/Intermediates.noindex/SoundcoreH30iControl.build/Debug/SoundcoreH30iControl-p.build/Objects-normal/arm64/AudioController~partial.swiftmodule"
+  },
+  "/Users/kagan/Documents/Varsayılan Proje/SoundcoreH30iControl/Sources/SoundcoreH30iControl/BLEProbe.swift" : {
+    "const-values" : "/Users/kagan/Documents/Varsayılan Proje/SoundcoreH30iControl/.build/out/Intermediates.noindex/SoundcoreH30iControl.build/Debug/SoundcoreH30iControl-p.build/Objects-normal/arm64/BLEProbe.swiftconstvalues",
+    "dependencies" : "/Users/kagan/Documents/Varsayılan Proje/SoundcoreH30iControl/.build/out/Intermediates.noindex/SoundcoreH30iControl.build/Debug/SoundcoreH30iControl-p.build/Objects-normal/arm64/BLEProbe.d",
+    "diagnostics" : "/Users/kagan/Documents/Varsayılan Proje/SoundcoreH30iControl/.build/out/Intermediates.noindex/SoundcoreH30iControl.build/Debug/SoundcoreH30iControl-p.build/Objects-normal/arm64/BLEProbe.dia",
+    "index-unit-output-path" : "/SoundcoreH30iControl.build/Debug/SoundcoreH30iControl-p.build/Objects-normal/arm64/BLEProbe.o",
+    "llvm-bc" : "/Users/kagan/Documents/Varsayılan Proje/SoundcoreH30iControl/.build/out/Intermediates.noindex/SoundcoreH30iControl.build/Debug/SoundcoreH30iControl-p.build/Objects-normal/arm64/BLEProbe.bc",
+    "object" : "/Users/kagan/Documents/Varsayılan Proje/SoundcoreH30iControl/.build/out/Intermediates.noindex/SoundcoreH30iControl.build/Debug/SoundcoreH30iControl-p.build/Objects-normal/arm64/BLEProbe.o",
+    "swift-dependencies" : "/Users/kagan/Documents/Varsayılan Proje/SoundcoreH30iControl/.build/out/Intermediates.noindex/SoundcoreH30iControl.build/Debug/SoundcoreH30iControl-p.build/Objects-normal/arm64/BLEProbe.swiftdeps",
+    "swiftmodule" : "/Users/kagan/Documents/Varsayılan Proje/SoundcoreH30iControl/.build/out/Intermediates.noindex/SoundcoreH30iControl.build/Debug/SoundcoreH30iControl-p.build/Objects-normal/arm64/BLEProbe~partial.swiftmodule"
+  },
+  "/Users/kagan/Documents/Varsayılan Proje/SoundcoreH30iControl/Sources/SoundcoreH30iControl/BluetoothInspector.swift" : {
+    "const-values" : "/Users/kagan/Documents/Varsayılan Proje/SoundcoreH30iControl/.build/out/Intermediates.noindex/SoundcoreH30iControl.build/Debug/SoundcoreH30iControl-p.build/Objects-normal/arm64/BluetoothInspector.swiftconstvalues",
+    "dependencies" : "/Users/kagan/Documents/Varsayılan Proje/SoundcoreH30iControl/.build/out/Intermediates.noindex/SoundcoreH30iControl.build/Debug/SoundcoreH30iControl-p.build/Objects-normal/arm64/BluetoothInspector.d",
+    "diagnostics" : "/Users/kagan/Documents/Varsayılan Proje/SoundcoreH30iControl/.build/out/Intermediates.noindex/SoundcoreH30iControl.build/Debug/SoundcoreH30iControl-p.build/Objects-normal/arm64/BluetoothInspector.dia",
+    "index-unit-output-path" : "/SoundcoreH30iControl.build/Debug/SoundcoreH30iControl-p.build/Objects-normal/arm64/BluetoothInspector.o",
+    "llvm-bc" : "/Users/kagan/Documents/Varsayılan Proje/SoundcoreH30iControl/.build/out/Intermediates.noindex/SoundcoreH30iControl.build/Debug/SoundcoreH30iControl-p.build/Objects-normal/arm64/BluetoothInspector.bc",
+    "object" : "/Users/kagan/Documents/Varsayılan Proje/SoundcoreH30iControl/.build/out/Intermediates.noindex/SoundcoreH30iControl.build/Debug/SoundcoreH30iControl-p.build/Objects-normal/arm64/BluetoothInspector.o",
+    "swift-dependencies" : "/Users/kagan/Documents/Varsayılan Proje/SoundcoreH30iControl/.build/out/Intermediates.noindex/SoundcoreH30iControl.build/Debug/SoundcoreH30iControl-p.build/Objects-normal/arm64/BluetoothInspector.swiftdeps",
+    "swiftmodule" : "/Users/kagan/Documents/Varsayılan Proje/SoundcoreH30iControl/.build/out/Intermediates.noindex/SoundcoreH30iControl.build/Debug/SoundcoreH30iControl-p.build/Objects-normal/arm64/BluetoothInspector~partial.swiftmodule"
+  },
+  "/Users/kagan/Documents/Varsayılan Proje/SoundcoreH30iControl/Sources/SoundcoreH30iControl/SoundcoreProtocol.swift" : {
+    "const-values" : "/Users/kagan/Documents/Varsayılan Proje/SoundcoreH30iControl/.build/out/Intermediates.noindex/SoundcoreH30iControl.build/Debug/SoundcoreH30iControl-p.build/Objects-normal/arm64/SoundcoreProtocol.swiftconstvalues",
+    "dependencies" : "/Users/kagan/Documents/Varsayılan Proje/SoundcoreH30iControl/.build/out/Intermediates.noindex/SoundcoreH30iControl.build/Debug/SoundcoreH30iControl-p.build/Objects-normal/arm64/SoundcoreProtocol.d",
+    "diagnostics" : "/Users/kagan/Documents/Varsayılan Proje/SoundcoreH30iControl/.build/out/Intermediates.noindex/SoundcoreH30iControl.build/Debug/SoundcoreH30iControl-p.build/Objects-normal/arm64/SoundcoreProtocol.dia",
+    "index-unit-output-path" : "/SoundcoreH30iControl.build/Debug/SoundcoreH30iControl-p.build/Objects-normal/arm64/SoundcoreProtocol.o",
+    "llvm-bc" : "/Users/kagan/Documents/Varsayılan Proje/SoundcoreH30iControl/.build/out/Intermediates.noindex/SoundcoreH30iControl.build/Debug/SoundcoreH30iControl-p.build/Objects-normal/arm64/SoundcoreProtocol.bc",
+    "object" : "/Users/kagan/Documents/Varsayılan Proje/SoundcoreH30iControl/.build/out/Intermediates.noindex/SoundcoreH30iControl.build/Debug/SoundcoreH30iControl-p.build/Objects-normal/arm64/SoundcoreProtocol.o",
+    "swift-dependencies" : "/Users/kagan/Documents/Varsayılan Proje/SoundcoreH30iControl/.build/out/Intermediates.noindex/SoundcoreH30iControl.build/Debug/SoundcoreH30iControl-p.build/Objects-normal/arm64/SoundcoreProtocol.swiftdeps",
+    "swiftmodule" : "/Users/kagan/Documents/Varsayılan Proje/SoundcoreH30iControl/.build/out/Intermediates.noindex/SoundcoreH30iControl.build/Debug/SoundcoreH30iControl-p.build/Objects-normal/arm64/SoundcoreProtocol~partial.swiftmodule"
+  },
+  "/Users/kagan/Documents/Varsayılan Proje/SoundcoreH30iControl/Sources/SoundcoreH30iControl/main.swift" : {
+    "const-values" : "/Users/kagan/Documents/Varsayılan Proje/SoundcoreH30iControl/.build/out/Intermediates.noindex/SoundcoreH30iControl.build/Debug/SoundcoreH30iControl-p.build/Objects-normal/arm64/main.swiftconstvalues",
+    "dependencies" : "/Users/kagan/Documents/Varsayılan Proje/SoundcoreH30iControl/.build/out/Intermediates.noindex/SoundcoreH30iControl.build/Debug/SoundcoreH30iControl-p.build/Objects-normal/arm64/main.d",
+    "diagnostics" : "/Users/kagan/Documents/Varsayılan Proje/SoundcoreH30iControl/.build/out/Intermediates.noindex/SoundcoreH30iControl.build/Debug/SoundcoreH30iControl-p.build/Objects-normal/arm64/main.dia",
+    "index-unit-output-path" : "/SoundcoreH30iControl.build/Debug/SoundcoreH30iControl-p.build/Objects-normal/arm64/main.o",
+    "llvm-bc" : "/Users/kagan/Documents/Varsayılan Proje/SoundcoreH30iControl/.build/out/Intermediates.noindex/SoundcoreH30iControl.build/Debug/SoundcoreH30iControl-p.build/Objects-normal/arm64/main.bc",
+    "object" : "/Users/kagan/Documents/Varsayılan Proje/SoundcoreH30iControl/.build/out/Intermediates.noindex/SoundcoreH30iControl.build/Debug/SoundcoreH30iControl-p.build/Objects-normal/arm64/main.o",
+    "swift-dependencies" : "/Users/kagan/Documents/Varsayılan Proje/SoundcoreH30iControl/.build/out/Intermediates.noindex/SoundcoreH30iControl.build/Debug/SoundcoreH30iControl-p.build/Objects-normal/arm64/main.swiftdeps",
+    "swiftmodule" : "/Users/kagan/Documents/Varsayılan Proje/SoundcoreH30iControl/.build/out/Intermediates.noindex/SoundcoreH30iControl.build/Debug/SoundcoreH30iControl-p.build/Objects-normal/arm64/main~partial.swiftmodule"
+  }
+}

@@ -1,0 +1,4 @@
+Target dependency graph (2 targets)
+Target 'AllExcludingTests' in project 'Aggregate'
+➜ Explicit dependency on target 'SoundcoreH30iControl-product' in project 'SoundcoreH30iControl'
+Target 'SoundcoreH30iControl-product' in project 'SoundcoreH30iControl' (no dependencies)
